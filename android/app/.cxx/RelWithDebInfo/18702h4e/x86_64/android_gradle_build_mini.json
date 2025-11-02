@@ -1,0 +1,20 @@
+{
+  "buildFiles": [
+    "/Users/diyalo/Documents/flutter/packages/flutter_tools/gradle/src/main/groovy/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/diyalo/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/diyalo/Documents/Development/Flutter Projects/web_view_demo/android/app/.cxx/RelWithDebInfo/18702h4e/x86_64",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/diyalo/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/diyalo/Documents/Development/Flutter Projects/web_view_demo/android/app/.cxx/RelWithDebInfo/18702h4e/x86_64",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {}
+}
